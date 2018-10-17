@@ -1,4 +1,3 @@
-# Exporting Website Files
 We recommend viewing your documentation site using `MUDBook` server before you export it. Once you are ready you can export the pages to the desired directory via `mudbook export` command.
 ```console
 > mudbook export --overwrite --docRoot C:\MyProject\raw_doc_dir --outputDir C:\MyProject\doc
