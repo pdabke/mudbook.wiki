@@ -1,5 +1,3 @@
-# Preparing Your Documentation
-
 ## Document Structure
 MUDBook supports Markdown files as well as HTML files. HTML-formatted files should not be full HTML documents but should contain what usually goes into the `body` of an HTML document. 
 
