@@ -1,4 +1,3 @@
-# Customizing Your Site
 By default, `MUDBook` uses built-in HTML template to generate Website content. You can provide your own template to customize the look and feel of your site. The best way to achieve this is to first use `init` option to copy the default template and other resources to your documentation folder. You can then modify the template and CSS files to produce the desired look an feel.
 
 ``` console
